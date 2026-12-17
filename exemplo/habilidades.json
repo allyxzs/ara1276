@@ -1,0 +1,39 @@
+{
+  "skills": [
+    {
+      "skill": "Spreadsheets",
+      "required": 4,
+      "current": 2,
+      "people": 26,
+      "criticality": 4
+    },
+    {
+      "skill": "Public speaking",
+      "required": 3,
+      "current": 2,
+      "people": 12,
+      "criticality": 2
+    },
+    {
+      "skill": "Data privacy",
+      "required": 5,
+      "current": 2,
+      "people": 40,
+      "criticality": 5
+    },
+    {
+      "skill": "Project planning",
+      "required": 4,
+      "current": 3,
+      "people": 15,
+      "criticality": 3
+    },
+    {
+      "skill": "Customer negotiation",
+      "required": 4,
+      "current": 1,
+      "people": 9,
+      "criticality": 4
+    }
+  ]
+}
